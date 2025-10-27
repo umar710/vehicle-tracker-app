@@ -1,16 +1,81 @@
-# React + Vite
+# 🚗 Vehicle Movement Simulator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A **React-based web app** that simulates a vehicle’s journey along a route using **React-Leaflet** and **OpenStreetMap**.
 
-Currently, two official plugins are available:
+### 🌐 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🔗 [https://vehicle-tracker-app-by-umar.netlify.app/](https://vehicle-tracker-app-by-umar.netlify.app/)
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+* 🗺️ **Interactive Map** – Real-time vehicle tracking with animated marker
+* 🎮 **Controls** – Play, Pause, Reset, and Step navigation
+* 📊 **Live Data** – Speed, coordinates, timestamp, and progress bar
+* 📱 **Responsive UI** – Built with Tailwind CSS
+* ⚙️ **Smooth Simulation** – Interval-based movement and speed calculation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠️ Tech Stack
+
+| Technology    | Purpose            |
+| ------------- | ------------------ |
+| React 18      | Frontend framework |
+| React-Leaflet | Map integration    |
+| Leaflet       | Mapping engine     |
+| Tailwind CSS  | Styling            |
+| Vite          | Build tool         |
+| Netlify       | Deployment         |
+
+---
+
+## 🚀 Quick Start
+
+```bash
+git clone <repo-url>
+cd vehicle-tracker-app
+npm install
+npm run dev
+```
+
+Then open **[http://localhost:5173](http://localhost:5173)**
+
+---
+
+## 📁 Structure
+
+```
+src/
+├── components/ (Map, Controls)
+├── utils/ (calculations.js)
+├── App.jsx
+└── index.css
+public/
+└── dummy-route.json
+```
+
+---
+
+## 🎯 Highlights
+
+✅ Map integration
+✅ Route visualization
+✅ Real-time simulation
+✅ Metadata display
+✅ Mobile-friendly
+
+---
+
+## 👨‍💻 Developer
+
+**Umar** — Frontend Developer Intern Candidate
+
+---
+
+🧭 **Live Now:** [vehicle-tracker-app-by-umar.netlify.app](https://vehicle-tracker-app-by-umar.netlify.app/)
+
+---
+
+Would you like me to make this version styled for **GitHub (with emojis and clean markdown formatting)**?
